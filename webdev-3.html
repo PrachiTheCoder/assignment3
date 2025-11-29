@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lab3 Assignment</title>
+  <link rel="stylesheet" href="style 2.css">
+  <link href="" rel="stylesheet">
+  <style>
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: Arial, Helvetica, sans-serif;
+background-color: rgb(190, 201, 201);
+text-align: center;
+
+}
+ .grid{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    flex-direction: column;
+    margin-top: 20px;
+    text-align: center;
+}
+.card{
+    width: 280px;
+    background: none;
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 0px 0px 10px rgba(0,0,0.1) ;
+    text-align: center;
+    max-width: 700px;
+}
+.container{
+    max-width: 1100px;
+    margin:0 auto;
+    padding: 0 16px;
+}
+
+.section{
+    padding: 32px 0;
+}
+.section{
+    font-size: 24px;
+    margin-bottom: 8px;
+}
+.section-text{
+    font-size: 14px;
+    line-height: 1.6;
+    color: blue;
+
+}
+
+  </style>
+</head>+
+<body>
+
+  <!-- HEADER / NAV -->
+  <header class="header">
+    <nav class="nav">
+      <h1 class="logo">My Portfolio</h1>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+
+    <div class="hero">
+      <h1 class="title animate-title">Hello, I'm Prachi<br>
+        Full stack developer</h1>
+      <p>I specialize in building modern, responsive websites using the latest HTML, CSS, and JavaScript techniques.</p>
+      <a href="#projects" class="btn">View My Work</a>
+    </div>
+    
+  </header>
+
+  <!-- ABOUT SECTION -->
+  <section id="about" class="about section">
+    <img  src="https://cdn-icons-png.flaticon.com/512/6997/6997668.png"
+    <div class="about-text">
+      <h2>About Me</h2>
+      <p>Hello! My name is Prachi and I am currently learning web development. This is my first portfolio website where I showcase my passion for creating interactive and responsive web pages. I am a student at KR Mangalam University pursuing a B.Tech degree and I am deeply interested in technology and coding. I love exploring new skills every day and I always aim to improve my knowledge in the field of web development with a hardworking and constant mindset. I am determined to grow as a developer and build creative projects that make a real impact.</p>
+    </div>
+  </section>
+
+  <!-- SKILLS SECTION -->
+  <section id="skills" class="skills section">
+    <h2>My Skills</h2> <br>
+      <div class="skill-box">HTML<br> beggginer     </div>
+      <div class="skill-box">CSS</div>
+      <div class="skill-box">JavaScript</div>
+      <div class="ski
+
+  <!-- PROJECTS USING CSS GRID -->
+  <section id="projects" class="projects section">
+    <h2>My Projects</h2> <br>
+    <div class="grid">
+      <div class="card">
+        <h3>Project 1</h3>
+        <p>A simple HTML & CSS webpage.</p>
+      </div>
+      <div class="card">
+        <h3>Project 2</h3>
+        <p>Another awesome mini project.</p>
+      </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="contact section">
+    <h2>Contact Me</h2> <br>
+    <form class="contact-form">
+      <input type="text" placeholder="Your Name">
+      <input type="email" placeholder="Your Email">
+      <textarea placeholder="Your Message"></textarea>
+      <button class="btn">Send Message</button>
+    </form>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <p>© 2025 Prachi. All Rights Reserved.</p>
+  </footer>
+
+</body>
+</html>
